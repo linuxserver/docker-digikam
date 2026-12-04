@@ -11,7 +11,6 @@ LABEL maintainer="hackerman"
 
 # title
 ENV TITLE=DigiKam \
-    NO_GAMEPAD=true \
     PIXELFLUX_WAYLAND=true
 
 RUN \
